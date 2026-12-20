@@ -1,4 +1,4 @@
-FROM ghcr.io/papra-hq/papra:26.7.1-root
+FROM ghcr.io/papra-hq/papra:26.8.0-root
 
 COPY run.sh /run.sh
 RUN chmod a+x /run.sh
